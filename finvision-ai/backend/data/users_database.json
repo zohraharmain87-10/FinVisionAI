@@ -1,0 +1,372 @@
+{
+  "users": {
+    "admin": {
+      "user_id": "USER001",
+      "username": "admin",
+      "password": "admin123",
+      "role": "customer",
+      "name": "Rajesh Kumar",
+      "age": 35,
+      "employment": {
+        "type": "Salaried",
+        "company": "TCS",
+        "years_in_current_job": 8,
+        "monthly_income": 85000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 10,
+        "total_accounts": 6,
+        "active_loans": [
+          {
+            "type": "Home Loan",
+            "amount": 2500000,
+            "emi": 25000,
+            "months_paid": 48,
+            "on_time_payments": 48,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 200000,
+            "current_usage": 30000,
+            "on_time_payments": 60,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [
+          {
+            "type": "Car Loan",
+            "amount": 500000,
+            "paid_on_time": true,
+            "closure_year": 2022
+          }
+        ],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 1,
+      "savings_balance": 450000,
+      "assets": {
+        "property": true,
+        "vehicle": true,
+        "investments": 800000
+      }
+    },
+    "demo": {
+      "user_id": "USER002",
+      "username": "demo",
+      "password": "demo123",
+      "role": "customer",
+      "name": "Priya Sharma",
+      "age": 28,
+      "employment": {
+        "type": "Salaried",
+        "company": "Infosys",
+        "years_in_current_job": 4,
+        "monthly_income": 55000,
+        "income_stability": "Medium"
+      },
+      "credit_history": {
+        "oldest_account_years": 5,
+        "total_accounts": 4,
+        "active_loans": [
+          {
+            "type": "Personal Loan",
+            "amount": 300000,
+            "emi": 8500,
+            "months_paid": 18,
+            "on_time_payments": 17,
+            "missed_payments": 1
+          },
+          {
+            "type": "Credit Card",
+            "limit": 100000,
+            "current_usage": 45000,
+            "on_time_payments": 40,
+            "missed_payments": 2
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 3,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 3,
+      "savings_balance": 120000,
+      "assets": {
+        "property": false,
+        "vehicle": true,
+        "investments": 150000
+      }
+    },
+    "user": {
+      "user_id": "USER003",
+      "username": "user",
+      "password": "user123",
+      "role": "customer",
+      "name": "Amit Patel",
+      "age": 24,
+      "employment": {
+        "type": "Self-employed",
+        "company": "Freelancer",
+        "years_in_current_job": 2,
+        "monthly_income": 35000,
+        "income_stability": "Low"
+      },
+      "credit_history": {
+        "oldest_account_years": 2,
+        "total_accounts": 2,
+        "active_loans": [
+          {
+            "type": "Credit Card",
+            "limit": 50000,
+            "current_usage": 42000,
+            "on_time_payments": 15,
+            "missed_payments": 5
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 5,
+        "defaults": 1,
+        "settlements": 0
+      },
+      "recent_inquiries": 6,
+      "savings_balance": 25000,
+      "assets": {
+        "property": false,
+        "vehicle": false,
+        "investments": 0
+      }
+    },
+    "banker1": {
+      "user_id": "BANKER001",
+      "username": "banker1",
+      "password": "banker123",
+      "role": "banker",
+      "name": "Suresh Reddy",
+      "designation": "Senior Loan Officer",
+      "employee_id": "EMP001",
+      "branch": "Mumbai Main Branch"
+    },
+    "banker2": {
+      "user_id": "BANKER002",
+      "username": "banker2",
+      "password": "banker123",
+      "role": "banker",
+      "name": "Kavita Singh",
+      "designation": "Loan Manager",
+      "employee_id": "EMP002",
+      "branch": "Delhi Branch"
+    },
+    "manager": {
+      "user_id": "BANKER003",
+      "username": "manager",
+      "password": "manager123",
+      "role": "banker",
+      "name": "Anil Kumar",
+      "designation": "Branch Manager",
+      "employee_id": "EMP003",
+      "branch": "Bangalore Branch"
+    },
+    "HMSP": {
+      "user_id": "USER004",
+      "username": "HMSP",
+      "password": "zoh@123",
+      "role": "customer",
+      "account_number": "ACC1001234567",
+      "pan_number": "ABCDE1234F",
+      "name": "Rajesh Kumar",
+      "age": 35,
+      "employment": {
+        "type": "Salaried",
+        "company": "TCS",
+        "years_in_current_job": 8,
+        "monthly_income": 85000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 10,
+        "total_accounts": 6,
+        "active_loans": [
+          {
+            "type": "Home Loan",
+            "amount": 2500000,
+            "emi": 25000,
+            "months_paid": 48,
+            "on_time_payments": 48,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 200000,
+            "current_usage": 30000,
+            "on_time_payments": 60,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [
+          {
+            "type": "Car Loan",
+            "amount": 500000,
+            "paid_on_time": true,
+            "closure_year": 2022
+          }
+        ],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 1,
+      "savings_balance": 450000,
+      "assets": {
+        "property": true,
+        "vehicle": true,
+        "investments": 800000
+      },
+      "registered_date": "2026-05-06T22:57:00.783829"
+    },
+    "SPHM": {
+      "user_id": "USER005",
+      "username": "SPHM",
+      "password": "san@2005",
+      "role": "customer",
+      "account_number": "ACC1001234569",
+      "pan_number": "KLMNO9012P",
+      "name": "Amit Patel",
+      "age": 24,
+      "employment": {
+        "type": "Self-employed",
+        "company": "Freelancer",
+        "years_in_current_job": 2,
+        "monthly_income": 35000,
+        "income_stability": "Low"
+      },
+      "credit_history": {
+        "oldest_account_years": 2,
+        "total_accounts": 2,
+        "active_loans": [
+          {
+            "type": "Credit Card",
+            "limit": 50000,
+            "current_usage": 42000,
+            "on_time_payments": 15,
+            "missed_payments": 5
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 5,
+        "defaults": 1,
+        "settlements": 0
+      },
+      "recent_inquiries": 6,
+      "savings_balance": 25000,
+      "assets": {
+        "property": false,
+        "vehicle": false,
+        "investments": 0
+      },
+      "registered_date": "2026-05-06T23:41:22.172058"
+    },
+    "SJDS": {
+      "user_id": "USER006",
+      "username": "SJDS",
+      "password": "sanj@00",
+      "role": "customer",
+      "account_number": "ACC1001234575",
+      "pan_number": "NOPQR3456S",
+      "name": "Karan Malhotra",
+      "age": 23,
+      "employment": {
+        "type": "Salaried",
+        "company": "Startup Tech",
+        "years_in_current_job": 1,
+        "monthly_income": 28000,
+        "income_stability": "Low"
+      },
+      "credit_history": {
+        "oldest_account_years": 1,
+        "total_accounts": 1,
+        "active_loans": [
+          {
+            "type": "Credit Card",
+            "limit": 30000,
+            "current_usage": 28000,
+            "on_time_payments": 8,
+            "missed_payments": 4
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 4,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 5,
+      "savings_balance": 15000,
+      "assets": {
+        "property": false,
+        "vehicle": false,
+        "investments": 0
+      },
+      "registered_date": "2026-05-07T00:13:49.817413"
+    },
+    "12345!@#$": {
+      "user_id": "USER007",
+      "username": "12345!@#$",
+      "password": "asdf@1234",
+      "role": "customer",
+      "account_number": "ACC1001234576",
+      "pan_number": "STUVW7890T",
+      "name": "Divya Kapoor",
+      "age": 36,
+      "employment": {
+        "type": "Business Owner",
+        "company": "Kapoor Textiles",
+        "years_in_current_job": 10,
+        "monthly_income": 120000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 12,
+        "total_accounts": 7,
+        "active_loans": [
+          {
+            "type": "Business Loan",
+            "amount": 3000000,
+            "emi": 55000,
+            "months_paid": 48,
+            "on_time_payments": 48,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 400000,
+            "current_usage": 60000,
+            "on_time_payments": 96,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [
+          {
+            "type": "Personal Loan",
+            "amount": 800000,
+            "paid_on_time": true,
+            "closure_year": 2021
+          }
+        ],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 1,
+      "savings_balance": 1800000,
+      "assets": {
+        "property": true,
+        "vehicle": true,
+        "investments": 3500000
+      },
+      "registered_date": "2026-05-07T00:18:07.703275"
+    }
+  }
+}

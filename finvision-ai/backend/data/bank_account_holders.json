@@ -1,0 +1,845 @@
+{
+  "account_holders": {
+    "ACC1001234567": {
+      "account_number": "ACC1001234567",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Mumbai Main Branch",
+      "ifsc_code": "FINV0001001",
+      "account_holder_name": "Rajesh Kumar",
+      "pan_number": "ABCDE1234F",
+      "aadhaar_number": "123456789012",
+      "date_of_birth": "1989-05-15",
+      "email": "rajesh.kumar@email.com",
+      "phone": "+91-9876543210",
+      "age": 35,
+      "employment": {
+        "type": "Salaried",
+        "company": "TCS",
+        "years_in_current_job": 8,
+        "monthly_income": 85000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 10,
+        "total_accounts": 6,
+        "active_loans": [
+          {
+            "type": "Home Loan",
+            "amount": 2500000,
+            "emi": 25000,
+            "months_paid": 48,
+            "on_time_payments": 48,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 200000,
+            "current_usage": 30000,
+            "on_time_payments": 60,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [
+          {
+            "type": "Car Loan",
+            "amount": 500000,
+            "paid_on_time": true,
+            "closure_year": 2022
+          }
+        ],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 1,
+      "savings_balance": 450000,
+      "assets": {
+        "property": true,
+        "vehicle": true,
+        "investments": 800000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2014-03-20"
+    },
+    "ACC1001234568": {
+      "account_number": "ACC1001234568",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Delhi Branch",
+      "ifsc_code": "FINV0001002",
+      "account_holder_name": "Priya Sharma",
+      "pan_number": "FGHIJ5678K",
+      "aadhaar_number": "234567890123",
+      "date_of_birth": "1996-08-22",
+      "email": "priya.sharma@email.com",
+      "phone": "+91-9876543211",
+      "age": 28,
+      "employment": {
+        "type": "Salaried",
+        "company": "Infosys",
+        "years_in_current_job": 4,
+        "monthly_income": 55000,
+        "income_stability": "Medium"
+      },
+      "credit_history": {
+        "oldest_account_years": 5,
+        "total_accounts": 4,
+        "active_loans": [
+          {
+            "type": "Personal Loan",
+            "amount": 300000,
+            "emi": 8500,
+            "months_paid": 18,
+            "on_time_payments": 17,
+            "missed_payments": 1
+          },
+          {
+            "type": "Credit Card",
+            "limit": 100000,
+            "current_usage": 45000,
+            "on_time_payments": 40,
+            "missed_payments": 2
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 3,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 3,
+      "savings_balance": 120000,
+      "assets": {
+        "property": false,
+        "vehicle": true,
+        "investments": 150000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2019-06-15"
+    },
+    "ACC1001234569": {
+      "account_number": "ACC1001234569",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Bangalore Branch",
+      "ifsc_code": "FINV0001003",
+      "account_holder_name": "Amit Patel",
+      "pan_number": "KLMNO9012P",
+      "aadhaar_number": "345678901234",
+      "date_of_birth": "2000-12-10",
+      "email": "amit.patel@email.com",
+      "phone": "+91-9876543212",
+      "age": 24,
+      "employment": {
+        "type": "Self-employed",
+        "company": "Freelancer",
+        "years_in_current_job": 2,
+        "monthly_income": 35000,
+        "income_stability": "Low"
+      },
+      "credit_history": {
+        "oldest_account_years": 2,
+        "total_accounts": 2,
+        "active_loans": [
+          {
+            "type": "Credit Card",
+            "limit": 50000,
+            "current_usage": 42000,
+            "on_time_payments": 15,
+            "missed_payments": 5
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 5,
+        "defaults": 1,
+        "settlements": 0
+      },
+      "recent_inquiries": 6,
+      "savings_balance": 25000,
+      "assets": {
+        "property": false,
+        "vehicle": false,
+        "investments": 0
+      },
+      "account_status": "Active",
+      "account_opened_date": "2022-01-15"
+    },
+    "ACC1001234570": {
+      "account_number": "ACC1001234570",
+      "account_type": "Current",
+      "bank_name": "FinVision Bank",
+      "branch": "Chennai Branch",
+      "ifsc_code": "FINV0001004",
+      "account_holder_name": "Sneha Reddy",
+      "pan_number": "PQRST3456U",
+      "aadhaar_number": "456789012345",
+      "date_of_birth": "1992-03-18",
+      "email": "sneha.reddy@email.com",
+      "phone": "+91-9876543213",
+      "age": 32,
+      "employment": {
+        "type": "Salaried",
+        "company": "Wipro",
+        "years_in_current_job": 6,
+        "monthly_income": 95000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 8,
+        "total_accounts": 5,
+        "active_loans": [
+          {
+            "type": "Car Loan",
+            "amount": 800000,
+            "emi": 18000,
+            "months_paid": 24,
+            "on_time_payments": 24,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 300000,
+            "current_usage": 50000,
+            "on_time_payments": 72,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [
+          {
+            "type": "Personal Loan",
+            "amount": 200000,
+            "paid_on_time": true,
+            "closure_year": 2021
+          }
+        ],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 2,
+      "savings_balance": 650000,
+      "assets": {
+        "property": true,
+        "vehicle": true,
+        "investments": 1200000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2016-09-10"
+    },
+    "ACC1001234571": {
+      "account_number": "ACC1001234571",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Pune Branch",
+      "ifsc_code": "FINV0001005",
+      "account_holder_name": "Vikram Singh",
+      "pan_number": "UVWXY7890Z",
+      "aadhaar_number": "567890123456",
+      "date_of_birth": "1985-11-25",
+      "email": "vikram.singh@email.com",
+      "phone": "+91-9876543214",
+      "age": 39,
+      "employment": {
+        "type": "Business Owner",
+        "company": "Singh Enterprises",
+        "years_in_current_job": 12,
+        "monthly_income": 150000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 15,
+        "total_accounts": 8,
+        "active_loans": [
+          {
+            "type": "Business Loan",
+            "amount": 5000000,
+            "emi": 85000,
+            "months_paid": 36,
+            "on_time_payments": 36,
+            "missed_payments": 0
+          },
+          {
+            "type": "Home Loan",
+            "amount": 3500000,
+            "emi": 35000,
+            "months_paid": 60,
+            "on_time_payments": 60,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 500000,
+            "current_usage": 80000,
+            "on_time_payments": 120,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [
+          {
+            "type": "Car Loan",
+            "amount": 1200000,
+            "paid_on_time": true,
+            "closure_year": 2020
+          },
+          {
+            "type": "Personal Loan",
+            "amount": 500000,
+            "paid_on_time": true,
+            "closure_year": 2018
+          }
+        ],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 0,
+      "savings_balance": 2500000,
+      "assets": {
+        "property": true,
+        "vehicle": true,
+        "investments": 5000000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2009-04-12"
+    },
+    "ACC1001234572": {
+      "account_number": "ACC1001234572",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Hyderabad Branch",
+      "ifsc_code": "FINV0001006",
+      "account_holder_name": "Ananya Iyer",
+      "pan_number": "ABCPQ1234R",
+      "aadhaar_number": "678901234567",
+      "date_of_birth": "1998-07-08",
+      "email": "ananya.iyer@email.com",
+      "phone": "+91-9876543215",
+      "age": 26,
+      "employment": {
+        "type": "Salaried",
+        "company": "Amazon",
+        "years_in_current_job": 3,
+        "monthly_income": 75000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 4,
+        "total_accounts": 3,
+        "active_loans": [
+          {
+            "type": "Credit Card",
+            "limit": 150000,
+            "current_usage": 25000,
+            "on_time_payments": 36,
+            "missed_payments": 1
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 1,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 2,
+      "savings_balance": 280000,
+      "assets": {
+        "property": false,
+        "vehicle": true,
+        "investments": 400000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2020-08-20"
+    },
+    "ACC1001234573": {
+      "account_number": "ACC1001234573",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Kolkata Branch",
+      "ifsc_code": "FINV0001007",
+      "account_holder_name": "Rahul Verma",
+      "pan_number": "DEFGH2345M",
+      "aadhaar_number": "789012345678",
+      "date_of_birth": "1995-02-14",
+      "email": "rahul.verma@email.com",
+      "phone": "+91-9876543216",
+      "age": 29,
+      "employment": {
+        "type": "Salaried",
+        "company": "Cognizant",
+        "years_in_current_job": 5,
+        "monthly_income": 62000,
+        "income_stability": "Medium"
+      },
+      "credit_history": {
+        "oldest_account_years": 6,
+        "total_accounts": 4,
+        "active_loans": [
+          {
+            "type": "Personal Loan",
+            "amount": 400000,
+            "emi": 12000,
+            "months_paid": 12,
+            "on_time_payments": 10,
+            "missed_payments": 2
+          },
+          {
+            "type": "Credit Card",
+            "limit": 120000,
+            "current_usage": 75000,
+            "on_time_payments": 48,
+            "missed_payments": 4
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 6,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 4,
+      "savings_balance": 85000,
+      "assets": {
+        "property": false,
+        "vehicle": true,
+        "investments": 120000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2018-11-05"
+    },
+    "ACC1001234574": {
+      "account_number": "ACC1001234574",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Ahmedabad Branch",
+      "ifsc_code": "FINV0001008",
+      "account_holder_name": "Meera Nair",
+      "pan_number": "IJKLM6789N",
+      "aadhaar_number": "890123456789",
+      "date_of_birth": "1991-09-30",
+      "email": "meera.nair@email.com",
+      "phone": "+91-9876543217",
+      "age": 33,
+      "employment": {
+        "type": "Salaried",
+        "company": "HCL Technologies",
+        "years_in_current_job": 7,
+        "monthly_income": 78000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 9,
+        "total_accounts": 5,
+        "active_loans": [
+          {
+            "type": "Home Loan",
+            "amount": 1800000,
+            "emi": 18000,
+            "months_paid": 30,
+            "on_time_payments": 30,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 180000,
+            "current_usage": 35000,
+            "on_time_payments": 84,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [
+          {
+            "type": "Car Loan",
+            "amount": 600000,
+            "paid_on_time": true,
+            "closure_year": 2023
+          }
+        ],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 1,
+      "savings_balance": 520000,
+      "assets": {
+        "property": true,
+        "vehicle": true,
+        "investments": 950000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2015-07-18"
+    },
+    "ACC1001234575": {
+      "account_number": "ACC1001234575",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Jaipur Branch",
+      "ifsc_code": "FINV0001009",
+      "account_holder_name": "Karan Malhotra",
+      "pan_number": "NOPQR3456S",
+      "aadhaar_number": "901234567890",
+      "date_of_birth": "2001-04-25",
+      "email": "karan.malhotra@email.com",
+      "phone": "+91-9876543218",
+      "age": 23,
+      "employment": {
+        "type": "Salaried",
+        "company": "Startup Tech",
+        "years_in_current_job": 1,
+        "monthly_income": 28000,
+        "income_stability": "Low"
+      },
+      "credit_history": {
+        "oldest_account_years": 1,
+        "total_accounts": 1,
+        "active_loans": [
+          {
+            "type": "Credit Card",
+            "limit": 30000,
+            "current_usage": 28000,
+            "on_time_payments": 8,
+            "missed_payments": 4
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 4,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 5,
+      "savings_balance": 15000,
+      "assets": {
+        "property": false,
+        "vehicle": false,
+        "investments": 0
+      },
+      "account_status": "Active",
+      "account_opened_date": "2023-03-10"
+    },
+    "ACC1001234576": {
+      "account_number": "ACC1001234576",
+      "account_type": "Current",
+      "bank_name": "FinVision Bank",
+      "branch": "Surat Branch",
+      "ifsc_code": "FINV0001010",
+      "account_holder_name": "Divya Kapoor",
+      "pan_number": "STUVW7890T",
+      "aadhaar_number": "012345678901",
+      "date_of_birth": "1988-06-12",
+      "email": "divya.kapoor@email.com",
+      "phone": "+91-9876543219",
+      "age": 36,
+      "employment": {
+        "type": "Business Owner",
+        "company": "Kapoor Textiles",
+        "years_in_current_job": 10,
+        "monthly_income": 120000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 12,
+        "total_accounts": 7,
+        "active_loans": [
+          {
+            "type": "Business Loan",
+            "amount": 3000000,
+            "emi": 55000,
+            "months_paid": 48,
+            "on_time_payments": 48,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 400000,
+            "current_usage": 60000,
+            "on_time_payments": 96,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [
+          {
+            "type": "Personal Loan",
+            "amount": 800000,
+            "paid_on_time": true,
+            "closure_year": 2021
+          }
+        ],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 1,
+      "savings_balance": 1800000,
+      "assets": {
+        "property": true,
+        "vehicle": true,
+        "investments": 3500000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2012-05-22"
+    },
+    "ACC1001234577": {
+      "account_number": "ACC1001234577",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Lucknow Branch",
+      "ifsc_code": "FINV0001011",
+      "account_holder_name": "Arjun Desai",
+      "pan_number": "XYZAB1234U",
+      "aadhaar_number": "123450987654",
+      "date_of_birth": "1999-11-08",
+      "email": "arjun.desai@email.com",
+      "phone": "+91-9876543220",
+      "age": 25,
+      "employment": {
+        "type": "Self-employed",
+        "company": "Freelance Designer",
+        "years_in_current_job": 2,
+        "monthly_income": 32000,
+        "income_stability": "Low"
+      },
+      "credit_history": {
+        "oldest_account_years": 2,
+        "total_accounts": 2,
+        "active_loans": [
+          {
+            "type": "Credit Card",
+            "limit": 40000,
+            "current_usage": 38000,
+            "on_time_payments": 12,
+            "missed_payments": 8
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 8,
+        "defaults": 1,
+        "settlements": 1
+      },
+      "recent_inquiries": 7,
+      "savings_balance": 18000,
+      "assets": {
+        "property": false,
+        "vehicle": false,
+        "investments": 0
+      },
+      "account_status": "Active",
+      "account_opened_date": "2022-09-15"
+    },
+    "ACC1001234578": {
+      "account_number": "ACC1001234578",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Indore Branch",
+      "ifsc_code": "FINV0001012",
+      "account_holder_name": "Pooja Gupta",
+      "pan_number": "CDEFG5678V",
+      "aadhaar_number": "234561098765",
+      "date_of_birth": "1993-01-20",
+      "email": "pooja.gupta@email.com",
+      "phone": "+91-9876543221",
+      "age": 31,
+      "employment": {
+        "type": "Salaried",
+        "company": "Tech Mahindra",
+        "years_in_current_job": 6,
+        "monthly_income": 68000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 7,
+        "total_accounts": 4,
+        "active_loans": [
+          {
+            "type": "Car Loan",
+            "amount": 700000,
+            "emi": 15000,
+            "months_paid": 18,
+            "on_time_payments": 18,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 140000,
+            "current_usage": 42000,
+            "on_time_payments": 60,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 2,
+      "savings_balance": 320000,
+      "assets": {
+        "property": false,
+        "vehicle": true,
+        "investments": 580000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2017-04-08"
+    },
+    "ACC1001234579": {
+      "account_number": "ACC1001234579",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Nagpur Branch",
+      "ifsc_code": "FINV0001013",
+      "account_holder_name": "Sanjay Rao",
+      "pan_number": "HIJKL9012W",
+      "aadhaar_number": "345672109876",
+      "date_of_birth": "1987-08-05",
+      "email": "sanjay.rao@email.com",
+      "phone": "+91-9876543222",
+      "age": 37,
+      "employment": {
+        "type": "Salaried",
+        "company": "L&T Infotech",
+        "years_in_current_job": 9,
+        "monthly_income": 92000,
+        "income_stability": "High"
+      },
+      "credit_history": {
+        "oldest_account_years": 11,
+        "total_accounts": 6,
+        "active_loans": [
+          {
+            "type": "Home Loan",
+            "amount": 2200000,
+            "emi": 22000,
+            "months_paid": 42,
+            "on_time_payments": 42,
+            "missed_payments": 0
+          },
+          {
+            "type": "Credit Card",
+            "limit": 250000,
+            "current_usage": 45000,
+            "on_time_payments": 96,
+            "missed_payments": 0
+          }
+        ],
+        "closed_loans": [
+          {
+            "type": "Car Loan",
+            "amount": 550000,
+            "paid_on_time": true,
+            "closure_year": 2022
+          }
+        ],
+        "total_missed_payments": 0,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 1,
+      "savings_balance": 720000,
+      "assets": {
+        "property": true,
+        "vehicle": true,
+        "investments": 1400000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2013-10-12"
+    },
+    "ACC1001234580": {
+      "account_number": "ACC1001234580",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Coimbatore Branch",
+      "ifsc_code": "FINV0001014",
+      "account_holder_name": "Neha Joshi",
+      "pan_number": "MNOPQ3456X",
+      "aadhaar_number": "456783210987",
+      "date_of_birth": "1997-12-18",
+      "email": "neha.joshi@email.com",
+      "phone": "+91-9876543223",
+      "age": 27,
+      "employment": {
+        "type": "Salaried",
+        "company": "Accenture",
+        "years_in_current_job": 4,
+        "monthly_income": 58000,
+        "income_stability": "Medium"
+      },
+      "credit_history": {
+        "oldest_account_years": 4,
+        "total_accounts": 3,
+        "active_loans": [
+          {
+            "type": "Personal Loan",
+            "amount": 250000,
+            "emi": 7500,
+            "months_paid": 15,
+            "on_time_payments": 13,
+            "missed_payments": 2
+          },
+          {
+            "type": "Credit Card",
+            "limit": 90000,
+            "current_usage": 55000,
+            "on_time_payments": 36,
+            "missed_payments": 3
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 5,
+        "defaults": 0,
+        "settlements": 0
+      },
+      "recent_inquiries": 4,
+      "savings_balance": 95000,
+      "assets": {
+        "property": false,
+        "vehicle": true,
+        "investments": 180000
+      },
+      "account_status": "Active",
+      "account_opened_date": "2020-02-25"
+    },
+    "ACC1001234581": {
+      "account_number": "ACC1001234581",
+      "account_type": "Savings",
+      "bank_name": "FinVision Bank",
+      "branch": "Visakhapatnam Branch",
+      "ifsc_code": "FINV0001015",
+      "account_holder_name": "Rohit Mehta",
+      "pan_number": "RSTUV7890Y",
+      "aadhaar_number": "567894321098",
+      "date_of_birth": "2002-05-30",
+      "email": "rohit.mehta@email.com",
+      "phone": "+91-9876543224",
+      "age": 22,
+      "employment": {
+        "type": "Salaried",
+        "company": "BPO Services",
+        "years_in_current_job": 1,
+        "monthly_income": 22000,
+        "income_stability": "Low"
+      },
+      "credit_history": {
+        "oldest_account_years": 1,
+        "total_accounts": 1,
+        "active_loans": [
+          {
+            "type": "Credit Card",
+            "limit": 25000,
+            "current_usage": 24000,
+            "on_time_payments": 6,
+            "missed_payments": 6
+          }
+        ],
+        "closed_loans": [],
+        "total_missed_payments": 6,
+        "defaults": 2,
+        "settlements": 0
+      },
+      "recent_inquiries": 8,
+      "savings_balance": 8000,
+      "assets": {
+        "property": false,
+        "vehicle": false,
+        "investments": 0
+      },
+      "account_status": "Active",
+      "account_opened_date": "2023-06-01"
+    }
+  }
+}
